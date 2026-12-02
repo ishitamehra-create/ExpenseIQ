@@ -82,7 +82,7 @@ The application will open in your browser.
 
 ## 🌐 Live Demo
 
-[Open ExpenseIQ Live Application](PASTE_YOUR_STREAMLIT_URL_HERE)
+[Open ExpenseIQ Live Application](https://expenseiq-5x3vmuruxmna2canj8tjpz.streamlit.app/)
 
 ## 👩‍💻 Author
 
@@ -95,3 +95,17 @@ GitHub: [ishitamehra-create](https://github.com/ishitamehra-create)
 ---
 
 *Built with Python and Streamlit as a practical Data Science project.*
+
+## 📸 Application Screenshots
+
+### 🏠 Dashboard
+![Dashboard](assets/screenshots/dashboard.png)
+
+### 💰 Income Management
+![Income](assets/screenshots/income.png)
+
+### 💸 Expense Management
+![Expense](assets/screenshots/expense.png)
+
+### 📊 Financial Reports
+![Reports](assets/screenshots/reports.png)
